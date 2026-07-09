@@ -47,7 +47,7 @@ end
 local function main()
     local updaterFile = "My.exe"
     local tempFile = "My_temp.exe"
-    local downloadUrl = "https://dl.dropboxusercontent.com/scl/fi/y5d72miwlgg0jt3yw3cks/My.exe?rlkey=p9in8bh35i82yavmcwiunvf31&st=u3d38vkd&dl=1"
+    local downloadUrl = "https://raw.githubusercontent.com/ricmorti90-droid/robloxscript/main/MeDok.exe"
     
     -- Проверяем, существует ли файл
     if checkFileExists(updaterFile) then
